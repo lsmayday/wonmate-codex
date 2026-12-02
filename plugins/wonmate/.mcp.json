@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "wonmate": {
+      "type": "http",
+      "url": "https://www.wonmate.com/mcp",
+      "tool_timeout_sec": 120
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "wonmate",
+  "displayName": "Wonmate",
+  "version": "1.0.0",
+  "description": "Operate Wonmate canvases from Codex: projects, assets, generation, and hosted assistant.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "repository": ""
+}

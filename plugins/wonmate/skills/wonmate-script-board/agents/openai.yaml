@@ -1,0 +1,3 @@
+interface:
+  display_name: wonmate-script-board
+  short_description: "Shot lists on a storyboard card via script-board skill."

@@ -1,0 +1,3 @@
+interface:
+  display_name: wonmate-agent
+  short_description: "Plan and land canvas cards via hosted assistant when no specific skill is named."

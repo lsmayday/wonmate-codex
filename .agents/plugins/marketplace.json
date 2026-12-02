@@ -1,0 +1,14 @@
+{
+  "name": "wonmate",
+  "plugins": [
+    {
+      "name": "wonmate",
+      "source": { "path": "./plugins/wonmate" },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

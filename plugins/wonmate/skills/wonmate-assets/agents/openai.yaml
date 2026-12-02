@@ -1,0 +1,3 @@
+interface:
+  display_name: wonmate-assets
+  short_description: "Search space assets and attach them to canvas nodes."
