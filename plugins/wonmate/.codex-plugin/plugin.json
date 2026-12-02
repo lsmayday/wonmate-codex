@@ -5,5 +5,10 @@
   "description": "Operate Wonmate canvases from Codex: projects, assets, generation, and hosted assistant.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
-  "repository": ""
+  "repository": "",
+  "interface": {
+    "displayName": "Wonmate",
+    "composerIcon": "https://www.wonmate.com/favicon.png",
+    "logo": "https://www.wonmate.com/favicon.png"
+  }
 }
